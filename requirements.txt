@@ -1,0 +1,17 @@
+# Web Framework and UI
+streamlit
+fastapi
+uvicorn
+requests
+
+# Environment and Utilities
+python-dotenv
+
+# AI and LLM Orchestration
+langchain
+langchain-google-genai
+langchain-community
+google-generativeai
+
+# Search and Tools
+tavily-python
